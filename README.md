@@ -71,7 +71,7 @@ pip install requests
 
 ### Python Scripts
 
-The easiest way to run the Pyhton scrips continuously is to use ```nohup```
+The easiest way to run the Python scrips continuously is to use ```nohup```
 
 ```bash
 nohup python3 rpilocator-rss-pushbullet.py &
@@ -89,7 +89,6 @@ After customzing the feed, update the ```FEED_URL``` variable.
 
 ```python
 FEED_URL = 'https://rpilocator.com/feed/?country=US,CA&cat=CM4'
-
 ```
 
 The example above will only send notifications if Compute Module 4 comes in stock at a US or Canadian store.
